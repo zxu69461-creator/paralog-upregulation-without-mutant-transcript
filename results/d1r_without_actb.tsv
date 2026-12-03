@@ -1,0 +1,2 @@
+contrast	n_a	n_b	targets_a	targets_b	diff_top5	ci_lo	ci_hi	diff_bottom5	bottom_ci_lo	bottom_ci_hi
+transcript-bearing minus transcript-free, without Actb	1074	216	412	106	0.03184301739247457	-0.03652231150178681	0.09608373596680521	-0.040399816541577704	-0.08757323278289558	0.0007831546454635235
